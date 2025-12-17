@@ -1,0 +1,24 @@
+﻿@page
+@model AuthMinimal.Pages.LoginModel
+
+
+	<div class="card p-4 shadow-lg" style="max-width: 400px; width: 100%; align-content:center;">
+		<h2 class="text-center mb-4">Connexion</h2>
+		<form method="post">
+			<div class="mb-3">
+				<label class="form-label">Email</label>
+				<input name="Email" type="email" placeholder="Email" class="form-control" required />
+			</div>
+			<div class="mb-3">
+				<label class="form-label">Mot de passe</label>
+				<input name="Password" type="password" placeholder="Mot de passe" class="form-control" required />
+			</div>
+			<button type="submit" class="btn btn-primary w-100">Se connecter</button>
+		</form>
+	</div>
+
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<p style="color:red">@Model.ErrorMessage</p>
